@@ -1,13 +1,51 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>pitch-deck</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Video Background</title>
+  <style>
+    /* 1. Remove default margins so the video touches the edges */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: sans-serif;
+    }
+
+    /* 2. Style the video to cover the entire screen */
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1; /* This is the magic line that pushes it behind your text */
+      object-fit: cover; /* Ensures the video doesn't stretch or distort */
+    }
+
+    /* 3. Style your content to sit on top */
+    .content {
+      position: relative; /* Keeps the text above the video */
+      z-index: 1;
+      color: white;
+      text-align: center;
+      padding-top: 30vh; /* Pushes the text down the screen a bit */
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay loop muted playsinline id="background-video">
+    <source src="https://assets.codepen.io/3364143/7btrrd.mp4" type="video/mp4">
+  </video>
+
+  <div class="content">
+    <h1>Lost in Space</h1>
+    <p>Seamless HTML5 video background.</p>
+  </div>
+
+</body>
 </html>
