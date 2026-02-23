@@ -1,13 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>pitch-deck</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Liquid Glass</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black m-0 p-0 h-screen w-screen overflow-hidden flex items-center justify-center font-sans antialiased">
+
+  <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0 opacity-50">
+    <source src="https://assets.codepen.io/3364143/7btrrd.mp4" type="video/mp4">
+  </video>
+
+  <div class="relative z-10 flex flex-col items-center justify-center p-12 rounded-3xl bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl max-w-lg mx-auto text-center mx-4">
+    
+    <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-4 text-transparent bg-clip-text bg-gradient-to-br from-indigo-400 via-purple-400 to-pink-500">
+      Deep Space
+    </h1>
+    
+    <p class="text-lg text-gray-300 mb-8 font-light tracking-wide leading-relaxed">
+      Experience the cosmos through a seamless, edge-to-edge liquid glass interface.
+    </p>
+    
+    <button class="px-8 py-3 rounded-full bg-white/90 text-black font-semibold hover:bg-white hover:scale-105 transition-all duration-300 shadow-[0_0_20px_rgba(236,72,153,0.3)]">
+      Explore Now
+    </button>
+  </div>
+
+</body>
 </html>
