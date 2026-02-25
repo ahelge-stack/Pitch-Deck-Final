@@ -164,7 +164,7 @@ const AnalyticsSlide = () => (
         <LiquidCard className="p-[clamp(20px,2.5vw,48px)]">
           <Monitor className="w-[clamp(32px,3vw,48px)] h-[clamp(32px,3vw,48px)] mb-[8%] text-white" strokeWidth={1.5} />
           <h3 className="font-bold text-[clamp(18px,1.8vw,36px)] leading-[1.2] mb-[2%]">Informational</h3>
-          <p className="text-[clamp(12px,1.05vw,20px)] text-white/80">Learn more about all of your friends in SLAM.</p>
+          <p className="text-[clamp(12px,1.05vw,20px)] text-white/80">Kahoot https://play.kahoot.it/v2/lobby?quizId=01a9a1e3-6d3f-496c-9ce8-ed5ea19b738c .</p>
         </LiquidCard>
         <LiquidCard className="p-[clamp(20px,2.5vw,48px)]">
           <Brain className="w-[clamp(32px,3vw,48px)] h-[clamp(32px,3vw,48px)] mb-[8%] text-white" strokeWidth={1.5} />
@@ -173,8 +173,8 @@ const AnalyticsSlide = () => (
         </LiquidCard>
         <LiquidCard className="p-[clamp(20px,2.5vw,48px)]">
           <Briefcase className="w-[clamp(32px,3vw,48px)] h-[clamp(32px,3vw,48px)] mb-[8%] text-white" strokeWidth={1.5} />
-          <h3 className="font-bold text-[clamp(18px,1.8vw,36px)] leading-[1.2] mb-[2%]">Prize</h3>
-          <p className="text-[clamp(12px,1.05vw,20px)] text-white/80">Secret Grand Prize for the Winner.</p>
+          <h3 className="font-bold text-[clamp(18px,1.8vw,36px)] leading-[1.2] mb-[2%]">IG Contest</h3>
+          <p className="text-[clamp(12px,1.05vw,20px)] text-white/80">It's time to Slam Spam.</p>
         </LiquidCard>
       </div>
       {/* Bottom Row: 2 cards */}
